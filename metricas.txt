@@ -1,0 +1,4 @@
+Observaciones de nivel: 200; retornos: 199; test: 40
+Omega: 0.033803; alpha: 0.67737; beta: 0.32163; persistencia: 0.99900
+QLIKE GARCH: -1.2800; constante: -1.0024 (menor es mejor)
+Volatilidad pronosticada siguiente observación: 0.2578%
